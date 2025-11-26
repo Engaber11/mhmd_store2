@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamdouh Stadium</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">Mamdouh Stadium</div>
+            <nav>
+                <ul>
+                    <li><a href="#">الرئيسية</a></li>
+                    <li><a href="#">ملاعبنا</a></li>
+                    <li><a href="#">اتصل بنا</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container booking-layout">
+            
+            <section class="info-section"> <!--السكشن الخاص بالمعلومات للحجز-->
+                <h1>ملعب مركز شباب القرامطه</h1>
+                <p class="subtitle">احجز موعدك الآن واستمتع بأفضل تجربة لعب.</p>
+                
+                <div class="info-card">
+                    <h3>معلومات هامة</h3>
+                    <ul>
+                        <li><strong>سعر الساعة:</strong> 250 جنيه (صباحاً) - 300 جنيه (مساءً)</li>
+                        <li><strong>مواعيد العمل:</strong> 7:00 صباحاً - 1:00 بعد منتصف الليل</li>
+                        <li><strong>أقل مدة حجز:</strong> ساعة واحدة</li>
+                        <li><strong>خدمات إضافية:</strong> كافيتريا، غرف تبديل ملابس</li>
+                    </ul>
+                </div>
+
+                <div class="info-card rules">
+                    <h3>تعليمات هامة</h3>
+                    <ul>
+                        <li>يرجى الحضور قبل موعد الحجز بـ 10 دقائق.</li>
+                        <li>في حال التأخير أكثر من 15 دقيقة، قد يتم إلغاء الحجز.</li>
+                        <li>يجب الالتزام بالزي الرياضي.</li>
+                    </ul>
+                </div>
+
+                <div class="contact-buttons">
+                    <a href="tel:+201021192141" class="btn btn-secondary">واتساب (01005762212)</a>
+                    <a href="" class="btn btn-secondary">اتصال (01005762212)</a>
+                </div>
+            </section>
+ 
+            <section class="form-section">
+                <h2>احجز موعد جديد</h2>
+                <form id="booking-form">
+                    <div class="form-group">
+                        <label for="name">اسمك كاملاً</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">رقم الموبايل</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">اختر التاريخ</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="time">اختر الوقت</label>
+                        <input type="time" id="time" name="time" required>
+                    </div>
+                    
+                    <div class="form-links">
+                        <a href="#">المواعيد المتاحة</a>
+                        <a href="#">حجز أسبوعي/شهري</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary">تأكيد الحجز الآن</button>
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <section class="features">
+        <div class="container">
+            <h2>لماذا تختار ملعبنا؟</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <span>🅿️</span>
+                    <h3>موقف سيارات</h3>
+                    <p>موقف واسع وآمن لجميع السيارات.</p>
+                </div>
+                <div class="feature-item">
+                    <span>💡</span>
+                    <h3>إضاءة ممتازة</h3>
+                    <p>إضاءة LED قوية مطابقة للمواصفات.</p>
+                </div>
+                <div class="feature-item">
+                    <span>☕</span>
+                    <h3>كافيتريا وخدمات</h3>
+                    <p>مشروبات باردة وساخنة وأكثر.</p>
+                </div>
+                <div class="feature-item">
+                    <span>📶</span>
+                    <h3>إنترنت مجاني</h3>
+                    <p>خدمة Wi-Fi سريعة في منطقة الاستراحة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 جميع الحقوق محفوظة - تصميم وبرمجه المهندس ممدوح</p>
+        </div>
+    </footer>
+
+</body>
+</html>
